@@ -1,6 +1,6 @@
 You likely found this page because module resolution failed while using `vite-tsconfig-paths`. This page describes the possible issues you may have encountered with configuring the plugin. **This page is maintained by the community,** so feel free to contribute some advice that you feel is missing.
 
-### You may need the `root` option
+## You may need the `root` option
 
 By default, the plugin uses the `root` option from your Vite config, which equals `process.cwd()` if not explicitly defined by you.
 
