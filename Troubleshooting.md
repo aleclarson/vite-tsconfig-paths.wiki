@@ -15,7 +15,7 @@ tsconfigPaths({
 
 ## You may need the `projects` option
 
-By default, the plugin tries to find a file called `tsconfig.json`, however if you're tsconfig is named something else (i.e. `tsconfig.base.json`) then you will need to specify the path to the tsconfig in the projects array.
+By default, the plugin tries to find a file called `tsconfig.json`, however if you're tsconfig is named something else (e.g. `tsconfig.base.json`) then you will need to specify the path to the tsconfig in the projects array.
 
 
 ```ts
