@@ -12,3 +12,14 @@ tsconfigPaths({
   root: '..'
 })
 ```
+
+## You may need the `projects` option
+
+By default, the plugin tries to find a file called `tsconfig.json`, however if you're tsconfig is named something else (i.e. `tsconfig.base.json`) then you will need to specify the path to the tsconfig in the projects array.
+
+
+```ts
+tsconfigPaths({
+  projects: [path.resolve(__dirname, 'tsconfig.base.json')],
+})
+```
