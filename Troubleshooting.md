@@ -23,3 +23,19 @@ tsconfigPaths({
   projects: [path.resolve(__dirname, 'tsconfig.base.json')],
 })
 ```
+
+## You may be sure at the import path
+
+By default, for some reason JetBrains IDE like Webstorm may provide wrong import path as autoimport function. Check that your import string be exactly like:
+```
+import tsconfigPaths from 'vite-tsconfig-paths';
+```
+ Otherwise, IDE may use `dist` folder like: 
+```
+import tsconfigPaths from 'vite-tsconfig-paths/dist';
+```
+
+At this case you will get an error on vite start:
+```
+ [ERROR] [plugin externalize-deps] Missing "./dist" export in "vite-tsconfig-paths" package
+```
