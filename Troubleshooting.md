@@ -15,7 +15,7 @@ tsconfigPaths({
 
 ## You may need the `projects` option
 
-By default, the plugin tries to find a file called `tsconfig.json`, however if you're tsconfig is named something else (e.g. `tsconfig.base.json`) then you will need to specify the path to the tsconfig in the projects array.
+By default, the plugin tries to find a file called `tsconfig.json`, however if your tsconfig is named something else (e.g. `tsconfig.base.json`) then you will need to specify the path to the tsconfig in the projects array.
 
 
 ```ts
@@ -27,11 +27,11 @@ tsconfigPaths({
 ## You may be sure at the import path
 
 By default, for some reason JetBrains IDE like Webstorm may provide wrong import path as autoimport function. Check that your import string be exactly like:
-```
+```ts
 import tsconfigPaths from 'vite-tsconfig-paths';
 ```
  Otherwise, IDE may use `dist` folder like: 
-```
+```ts
 import tsconfigPaths from 'vite-tsconfig-paths/dist';
 ```
 
